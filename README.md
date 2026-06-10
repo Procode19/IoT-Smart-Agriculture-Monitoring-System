@@ -165,34 +165,31 @@ The ESP32 sends sensor readings to **ThingSpeak Cloud Dashboard** using Wi-Fi.
 
 ## 🔧 Wokwi Simulation
 
-![Wokwi Simulation](screenshots/wokwi_simulation.png)
+<img src="screenshots/wokwi_simulation.png" width="900">
 
 ---
 
 ## ☁️ ThingSpeak Dashboard - Temperature & Humidity
 
-![ThingSpeak Dashboard 1](screenshots/thingspeak_dashboard_1.png)
+<img src="screenshots/thingspeak_dashboard_1.png" width="900">
 
 ---
 
 ## 🌱 ThingSpeak Dashboard - Soil Moisture Monitoring
 
-![ThingSpeak Dashboard 2](screenshots/thingspeak_dashboard_2.png)
+<img src="screenshots/thingspeak_dashboard_2.png" width="900">
 
 ---
 
 ## 📊 ThingSpeak Dashboard - Real-Time Sensor Analytics
 
-![ThingSpeak Dashboard 3](screenshots/thingspeak_dashboard_3.png)
+<img src="screenshots/thingspeak_dashboard_3.png" width="900">
 
 ---
 
 ## 💻 Serial Monitor Output
 
-![Serial Monitor](screenshots/serial_monitor_output.png)
-
----
-
+<img src="screenshots/serial_monitor_output.png" width="900">
 # ▶️ How to Run the Project
 
 ### Step 1: Clone Repository
